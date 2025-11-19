@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "charliermarsh.ruff",
+    "dorzey.vscode-sqlfluff",
+    "esbenp.prettier-vscode",
+    "ms-azuretools.vscode-docker",
+    "rust-lang.rust-analyzer",
+    "tamasfe.even-better-toml"
+  ]
+}
