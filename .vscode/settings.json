@@ -5,7 +5,8 @@
   "[dockerfile]": {
     "editor.defaultFormatter": "ms-azuretools.vscode-docker"
   },
-  "[toml]": { "editor.defaultFormatter": "tamasfe.even-better-toml" },
+  "[python]": { "editor.defaultFormatter": "charliermarsh.ruff" },
   "[rust]": { "editor.defaultFormatter": "rust-lang.rust-analyzer" },
-  "[sql]": { "editor.defaultFormatter": "dorzey.vscode-sqlfluff" }
+  "[sql]": { "editor.defaultFormatter": "dorzey.vscode-sqlfluff" },
+  "[toml]": { "editor.defaultFormatter": "tamasfe.even-better-toml" }
 }
